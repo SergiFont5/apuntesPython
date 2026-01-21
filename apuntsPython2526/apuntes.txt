@@ -1,0 +1,8 @@
+1) Python es un lenguaje interpretado.
+
+2) Instalamos Python manager y la extensión de python del vscode.
+
+3) Python se instala en el ordenador.
+    Los paquetes y dependencias no queremos que se isntalen de manera global, si no en cada proyecto específico.
+    Las dependencias se guardan en la carpeta venv, gestor más utilizado de python.
+    Hay que configurar donde va a buscar las dependencias.
